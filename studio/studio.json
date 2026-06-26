@@ -1,12 +1,12 @@
 {
     "bundles": [
-        "C:/_config/bundles/gt/globals/v0.2.0",
-        "C:/_config/bundles/gt/devtools/v0.2.0",
-        "C:/_config/bundles/gt/envoy/v0.4.0",
-        "C:/_config/bundles/gt/ext/python/v3.11.9-envoy.2",
-        "C:/_config/bundles/gt/pythoncore/v0.2.0",
-        "C:/_config/bundles/gt/krita/wrapper/v0.1.0",
-        "C:/_config/bundles/gt/unreal/tools/v0.1.0",
-        "C:/_config/bundles/gt/unreal/wrapper/v0.1.0"
+        "${ENVOY_BNDLE_PROD}/gt/globals/v0.2.0",
+        "${ENVOY_BNDLE_PROD}/gt/devtools/v0.2.0",
+        "${ENVOY_BNDLE_PROD}/gt/envoy/v0.4.0",
+        "${ENVOY_BNDLE_PROD}/gt/ext/python/v3.11.9-envoy.2",
+        "${ENVOY_BNDLE_PROD}/gt/pythoncore/v0.2.0",
+        "${ENVOY_BNDLE_PROD}/gt/krita/wrapper/v0.1.0",
+        "${ENVOY_BNDLE_PROD}/gt/unreal/tools/v0.1.0",
+        "${ENVOY_BNDLE_PROD}/gt/unreal/wrapper/v0.1.0"
     ]
 }
