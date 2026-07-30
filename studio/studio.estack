@@ -1,0 +1,16 @@
+name: production
+namespace: studio
+source:
+  type: local
+metadata:
+  owner: envoy
+  tier: production
+  support_channel: "#envoy"
+bundles:
+  - path: ${STUDIO_BUNDLE_ROOT}/globals/4.2.0
+
+  # Python Standalone Runtime
+  - path: ${STUDIO_BUNDLE_ROOT}/python/3.11.9-envoy.1
+
+  - path: ${STUDIO_BUNDLE_ROOT}/pythoncore/3.11.9
+  - path: ${STUDIO_BUNDLE_ROOT}/lighting/12.4.1
