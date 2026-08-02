@@ -1,0 +1,14 @@
+namespace: studio
+source:
+  type: local
+metadata:
+  owner: envoy
+  tier: production
+  support_channel: "#envoy"
+bundles:
+  - path: ${ENVOY_STUDIO_BNDLS}/globals/0.3.0
+
+  # Python Standalone Runtime
+  - path: ${ENVOY_STUDIO_BNDLS}/ext/python/3.11.9-envoy.2
+  - path: ${ENVOY_STUDIO_BNDLS}/ext/pyside/6.11.1-envoy.1
+  - path: ${ENVOY_STUDIO_BNDLS}/ext/qtshim/2.0.5-envoy.1
